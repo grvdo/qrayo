@@ -1,0 +1,19 @@
+{
+  "name": "QRayo · imágenes por luz",
+  "short_name": "QRayo",
+  "lang": "es",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f3f3ed",
+  "theme_color": "#f3f3ed",
+  "description": "Transferencia óptica de imágenes por QR animados, sin Wi-Fi ni nube.",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
